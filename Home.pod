@@ -146,6 +146,7 @@ The help command takes no arguement (data)</p>
 <br>
 <p align='center'>We hope this documentation helped you understand our program(MPEL, MySQL Python Easy Launcher) better.If you still have doubts, then you can message the dev your problem</p>
 <br>
+<p>Explore this page with <b>IMAGES</b> with the documentation provided in code.</p>
 <p align='center'><i>THE END</i></p>
 </body>
 </html>
